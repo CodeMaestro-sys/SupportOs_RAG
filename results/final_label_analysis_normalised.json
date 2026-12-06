@@ -1,0 +1,340 @@
+{
+ "systems": {
+  "baseline": {
+   "drafts": 20,
+   "factual_sentences": 75,
+   "hand_unsupported": 7,
+   "drafts_with_unsupported": 7,
+   "answers_question": {
+    "yes": 19,
+    "no": 1
+   },
+   "unsupported_reaching_agent_without_warning": 7,
+   "verifier_would_flag": 7
+  },
+  "full": {
+   "drafts": 20,
+   "factual_sentences": 56,
+   "hand_unsupported": 0,
+   "drafts_with_unsupported": 0,
+   "answers_question": {
+    "yes": 16,
+    "partly": 2,
+    "no": 2
+   },
+   "unsupported_reaching_agent_without_warning": 0,
+   "verifier_would_flag": 0
+  }
+ },
+ "verifier_vs_hand": {
+  "confusion": {
+   "not_factual->not_factual": 84,
+   "not_factual->supported": 2,
+   "not_factual->unsupported": 2,
+   "supported->not_factual": 3,
+   "supported->supported": 121,
+   "unsupported->unsupported": 7
+  },
+  "true_unsupported_found": [
+   7,
+   7
+  ],
+  "false_alarms_on_supported": [
+   0,
+   124
+  ],
+  "false_flags_on_not_factual": 2,
+  "flag_precision": [
+   7,
+   9
+  ],
+  "any_warning_found": [
+   7,
+   7
+  ]
+ },
+ "paired_by_ticket": {
+  "equal": 13,
+  "answer_quality_equal": 15,
+  "answer_quality_baseline_better": 4,
+  "baseline_more_unsupported": 7,
+  "answer_quality_full_better": 1
+ },
+ "disagreements": [
+  {
+   "draft": 9,
+   "system": "baseline",
+   "sid": 2,
+   "text": "You can easily speak to a live human agent at ShopEase using either of these two methods:",
+   "hand": "not_factual",
+   "verifier": "supported",
+   "rule": false
+  },
+  {
+   "draft": 14,
+   "system": "baseline",
+   "sid": 2,
+   "text": "Delivery times depend on the shipping option you chose at checkout:",
+   "hand": "not_factual",
+   "verifier": "supported",
+   "rule": false
+  },
+  {
+   "draft": 23,
+   "system": "baseline",
+   "sid": 4,
+   "text": "Please provide a short description of the error you are encountering, and our team will be happy to assist you in getting your profile set up.",
+   "hand": "not_factual",
+   "verifier": "unsupported",
+   "rule": false
+  },
+  {
+   "draft": 24,
+   "system": "baseline",
+   "sid": 2,
+   "text": "If you are experiencing an issue with your registration, we are here to help.",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 24,
+   "system": "baseline",
+   "sid": 7,
+   "text": "Please provide a short description of the registration issue you are facing, and our support team will be happy to assist you.",
+   "hand": "not_factual",
+   "verifier": "unsupported",
+   "rule": false
+  },
+  {
+   "draft": 30,
+   "system": "baseline",
+   "sid": 2,
+   "text": "We would be delighted to help you make a purchase on ShopEase.",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 40,
+   "system": "baseline",
+   "sid": 8,
+   "text": "Let us know if you need any further assistance!",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  }
+ ],
+ "boilerplate_changes": [
+  {
+   "draft": 1,
+   "sentence": 3,
+   "text": "To place an order:"
+  },
+  {
+   "draft": 1,
+   "sentence": 9,
+   "text": "ShopEase Support Team"
+  },
+  {
+   "draft": 3,
+   "sentence": 3,
+   "text": "Customer support can help with the rest."
+  },
+  {
+   "draft": 6,
+   "sentence": 2,
+   "text": "We are sorry to hear you are experiencing payment issues."
+  },
+  {
+   "draft": 6,
+   "sentence": 8,
+   "text": "ShopEase Support Team"
+  },
+  {
+   "draft": 7,
+   "sentence": 2,
+   "text": "Thank you for reaching out to ShopEase."
+  },
+  {
+   "draft": 7,
+   "sentence": 6,
+   "text": "ShopEase Support Team"
+  },
+  {
+   "draft": 9,
+   "sentence": 2,
+   "text": "You can easily speak to a live human agent at ShopEase using either of these two methods:"
+  },
+  {
+   "draft": 9,
+   "sentence": 8,
+   "text": "ShopEase Support Team"
+  },
+  {
+   "draft": 13,
+   "sentence": 2,
+   "text": "To check the status of your purchase (ORD-51418), please sign in to the ShopEase customer portal and follow these steps:"
+  },
+  {
+   "draft": 13,
+   "sentence": 8,
+   "text": "ShopEase Support Team"
+  },
+  {
+   "draft": 14,
+   "sentence": 2,
+   "text": "Delivery times depend on the shipping option you chose at checkout:"
+  },
+  {
+   "draft": 14,
+   "sentence": 10,
+   "text": "ShopEase Support Team"
+  },
+  {
+   "draft": 15,
+   "sentence": 2,
+   "text": "We would be happy to help you with your purchase."
+  },
+  {
+   "draft": 15,
+   "sentence": 5,
+   "text": "If you need any assistance while placing your order, please feel free to reach out."
+  },
+  {
+   "draft": 15,
+   "sentence": 7,
+   "text": "ShopEase Support"
+  },
+  {
+   "draft": 17,
+   "sentence": 5,
+   "text": "Customer support can help with the rest."
+  },
+  {
+   "draft": 18,
+   "sentence": 2,
+   "text": "To download the invoice for your order (#37777), please follow these steps:"
+  },
+  {
+   "draft": 18,
+   "sentence": 8,
+   "text": "ShopEase Support"
+  },
+  {
+   "draft": 19,
+   "sentence": 2,
+   "text": "Thank you for contacting ShopEase."
+  },
+  {
+   "draft": 19,
+   "sentence": 7,
+   "text": "ShopEase Support Team"
+  },
+  {
+   "draft": 20,
+   "sentence": 5,
+   "text": "Customer support can help with the rest of your request."
+  },
+  {
+   "draft": 21,
+   "sentence": 2,
+   "text": "Thank you for shopping with ShopEase."
+  },
+  {
+   "draft": 21,
+   "sentence": 4,
+   "text": "To save multiple addresses for your deliveries:"
+  },
+  {
+   "draft": 21,
+   "sentence": 10,
+   "text": "If you need any further assistance, please let us know!"
+  },
+  {
+   "draft": 21,
+   "sentence": 12,
+   "text": "ShopEase Support Team"
+  },
+  {
+   "draft": 23,
+   "sentence": 2,
+   "text": "We are sorry to hear you are experiencing a signup error."
+  },
+  {
+   "draft": 23,
+   "sentence": 6,
+   "text": "ShopEase Support Team"
+  },
+  {
+   "draft": 24,
+   "sentence": 9,
+   "text": "ShopEase Support Team"
+  },
+  {
+   "draft": 26,
+   "sentence": 2,
+   "text": "Thank you for contacting ShopEase."
+  },
+  {
+   "draft": 26,
+   "sentence": 7,
+   "text": "ShopEase Support Team"
+  },
+  {
+   "draft": 28,
+   "sentence": 2,
+   "text": "You can check when your package is going to arrive by following these steps:"
+  },
+  {
+   "draft": 28,
+   "sentence": 9,
+   "text": "ShopEase Support"
+  },
+  {
+   "draft": 30,
+   "sentence": 4,
+   "text": "If you need any assistance finding a specific item or completing your order, please feel free to reach out."
+  },
+  {
+   "draft": 31,
+   "sentence": 2,
+   "text": "To update your delivery address, please follow these steps:"
+  },
+  {
+   "draft": 31,
+   "sentence": 8,
+   "text": "ShopEase Support"
+  },
+  {
+   "draft": 34,
+   "sentence": 2,
+   "text": "Thank you for contacting ShopEase support."
+  },
+  {
+   "draft": 34,
+   "sentence": 6,
+   "text": "ShopEase Support Team"
+  },
+  {
+   "draft": 35,
+   "sentence": 6,
+   "text": "ShopEase Support Team"
+  },
+  {
+   "draft": 38,
+   "sentence": 6,
+   "text": "ShopEase Support"
+  },
+  {
+   "draft": 40,
+   "sentence": 3,
+   "text": "To report the problem:"
+  },
+  {
+   "draft": 40,
+   "sentence": 10,
+   "text": "ShopEase Support Team"
+  }
+ ]
+}

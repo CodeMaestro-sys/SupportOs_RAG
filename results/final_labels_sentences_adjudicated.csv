@@ -1,0 +1,220 @@
+﻿draft_id,sentence_id,sentence,label
+1,1,Hello!,not_factual
+1,2,You can view and select available delivery options during the checkout process when placing an order.,supported
+1,3,To place an order:,supported
+1,4,Add items to your cart and click Checkout.,supported
+1,5,Confirm or choose your delivery address.,supported
+1,6,"Select your preferred delivery option (such as standard, express, same-day where available, or store pickup).",supported
+1,7,"If you need further assistance, please feel free to reach out to our customer support team at +91 00000 00000 or support@shopease.example (Monday to Friday, 9 AM to 6 PM).",supported
+1,8,"Best regards,",not_factual
+1,9,ShopEase Support Team,supported
+2,1,Hello!,not_factual
+2,2,"To check or download your invoice, open Account Settings and select Billing History, then choose the appropriate date range.",supported
+2,3,"All invoices are listed with their invoice number, order number, date, and amount in ₹, and you can click an invoice to view its details or download it.",supported
+2,4,"Additionally, an invoice is created and emailed to your registered address once the order is dispatched.",supported
+2,5,"If your invoice is missing after dispatch, please check your spam folder and then contact customer support.",supported
+3,1,"If a payment method is not shown at checkout, it may not be available for your order.",supported
+3,2,"You can try another method, or contact customer support on +91 00000 00000 or support@shopease.example (Monday to Friday, 9 AM to 6 PM).",supported
+3,3,Customer support can help with the rest.,supported
+4,1,"Are you experiencing a sign-up problem like not receiving a verification email, an expired link, or an ""email already registered"" message?",supported
+5,1,Hello!,not_factual
+5,2,"For sign-up problems, if you are not receiving the verification email, please check your spam folder and wait 10 minutes before choosing Resend email on the login page.",supported
+5,3,"If the link is expired, note that it works for 24 hours and you can request a new one from the login page.",supported
+5,4,"If you see ""Email already registered"", you already have an account and should use Forgot Password on the login page.",supported
+5,5,"If you are still stuck, you can contact customer support on +91 00000 00000 or support@shopease.example, available Monday to Friday from 9 AM to 6 PM, and provide the email address you used.",supported
+6,1,"Dear Customer,",not_factual
+6,2,We are sorry to hear you are experiencing payment issues.,supported
+6,3,"You can submit a complaint at any time through the ShopEase customer portal: sign in, go to My Orders, select your order, and choose Report a problem.",supported
+6,4,"Alternatively, you can contact customer support at +91 00000 00000, via email at support@shopease.example, or through live chat on our website (Monday to Friday, 9 AM to 6 PM).",supported
+6,5,Please include your order number and a short description of the issue so we can assist you promptly.,supported
+6,6,We will confirm receipt within one business day and provide an outcome within three business days.,supported
+6,7,"Best regards,",not_factual
+6,8,ShopEase Support Team,supported
+7,1,Hello!,not_factual
+7,2,Thank you for reaching out to ShopEase.,supported
+7,3,"While our current support guides cover creating an account and accessing invoices, they do not contain specific details regarding shipping periods.",supported
+7,4,"If you need further assistance with your order or shipping times, please feel free to contact our customer support team at support@shopease.example or call us at +91 00000 00000 (Monday to Friday, 9 AM to 6 PM), and we will be happy to help you.",supported
+7,5,"Best regards,",not_factual
+7,6,ShopEase Support Team,supported
+8,1,"To place an order on ShopEase, you need a free account on www.shopease.example.",supported
+8,2,"Add items to your cart and click Checkout, then confirm or choose your delivery address.",supported
+8,3,"Next, select a delivery option such as standard, express, same-day, or store pickup.",supported
+8,4,"Finally, choose a payment method and click Place Order.",supported
+8,5,"For any other problem, customer support can help you.",supported
+9,1,Hello!,not_factual
+9,2,You can easily speak to a live human agent at ShopEase using either of these two methods:,supported
+9,3,Phone: Call us directly at +91 00000 00000.,supported
+9,4,"Live Chat: Visit www.shopease.example and choose the ""Talk to an agent"" option.",supported
+9,5,"Our support hours are Monday to Friday, 9 AM to 6 PM.",supported
+9,6,"To help us assist you quickly, please have your order number (e.g., ORD-12345) or registered email address ready.",supported
+9,7,"Best regards,",not_factual
+9,8,ShopEase Support Team,supported
+10,1,"To save a new delivery address to your account, sign in to the ShopEase customer portal and open Account Settings.",supported
+10,2,Then select Saved Addresses and click Add a New Address.,supported
+10,3,"Enter the full address, including the PIN code and a contact number, and tick Make default if you want it used automatically at checkout.",supported
+11,1,"To see which delivery options are available for you, enter your PIN code at checkout.",supported
+11,2,The options you see depend on your delivery address and the items in your cart.,supported
+12,1,The estimated delivery date is shown on your order page under My Orders and in your dispatch email.,supported
+12,2,Deliveries to remote areas can take up to 2 additional business days.,supported
+13,1,Hello!,not_factual
+13,2,"To check the status of your purchase (ORD-51418), please sign in to the ShopEase customer portal and follow these steps:",supported
+13,3,Open My Orders.,supported
+13,4,Select your order.,supported
+13,5,"Click Refund Status (if checking a refund) to view your progress—statuses include Requested, Approved, Processing, or Completed.",supported
+13,6,"If you need further assistance, please feel free to reach out to our customer support team at +91 00000 00000 or support@shopease.example, Monday to Friday, 9 AM to 6 PM.",supported
+13,7,"Best regards,",not_factual
+13,8,ShopEase Support Team,supported
+14,1,Hello!,not_factual
+14,2,Delivery times depend on the shipping option you chose at checkout:,supported
+14,3,Standard delivery: 4 to 6 business days,supported
+14,4,Express delivery: 1 to 2 business days,supported
+14,5,Deliveries to remote areas may take up to 2 additional business days.,supported
+14,6,"Please note that delivery times start on the day your order is dispatched, not the day it is placed.",supported
+14,7,"Orders placed before 12 PM on a business day are dispatched the same day, while those placed after 12 PM are dispatched the next business day (business days exclude Sundays and public holidays).",supported
+14,8,You can find your estimated delivery date on your order page under My Orders and in your dispatch email.,supported
+14,9,"Best regards,",not_factual
+14,10,ShopEase Support Team,supported
+15,1,Hello!,not_factual
+15,2,We would be happy to help you with your purchase.,supported
+15,3,"To get started, simply sign in to your ShopEase account, add your preferred delivery address under Account Settings > Saved Addresses, and select it at checkout.",supported
+15,4,We currently deliver within India.,supported
+15,5,"If you need any assistance while placing your order, please feel free to reach out.",supported
+15,6,"Best regards,",not_factual
+15,7,ShopEase Support,supported
+16,1,"If you need to edit an account detail that cannot be edited online, such as a name that is locked after an order has been placed, please contact customer support at +91 00000 00000 or support@shopease.example, available Monday to Friday from 9 AM to 6 PM.",supported
+17,1,The estimated delivery date is shown on the order page and in your dispatch email.,supported
+17,2,"The delivery time starts on the day your order is dispatched, rather than the day you place it.",supported
+17,3,"Orders placed before 12 PM on a business day are dispatched the same day, while those placed after 12 PM are dispatched the next business day.",supported
+17,4,Please note that business days exclude Sundays and public holidays.,supported
+17,5,Customer support can help with the rest.,supported
+18,1,Hello!,not_factual
+18,2,"To download the invoice for your order (#37777), please follow these steps:",supported
+18,3,Sign in to the ShopEase customer portal and open My Orders.,supported
+18,4,Select your order and click Download Invoice to save it as a PDF. (Please note that invoices are created and emailed to your registered address once the order is dispatched).,supported
+18,5,"Alternatively, you can view multiple invoices by going to Account Settings > Billing History, choosing your date range, and clicking on the specific invoice to download it.",supported
+18,6,"If your order has been dispatched and you cannot find the invoice, please check your spam folder or contact us.",supported
+18,7,"Best regards,",not_factual
+18,8,ShopEase Support,supported
+19,1,"Hello,",not_factual
+19,2,Thank you for contacting ShopEase.,supported
+19,3,"If you need to correct the name or address on an invoice, please contact our customer support at +91 00000 00000 or support@shopease.example (Monday to Friday, 9 AM to 6 PM) with your invoice number.",supported
+19,4,A corrected invoice will be issued within 3 business days.,supported
+19,5,"For other account information updates, please sign in to the ShopEase customer portal and visit your Account Settings.",unsupported
+19,6,"Best regards,",not_factual
+19,7,ShopEase Support Team,supported
+20,1,"If an item is out of stock, it cannot be added to the cart.",supported
+20,2,"If your payment fails, please see the payment problems guide.",supported
+20,3,"For any other problem, you can contact customer support on +91 00000 00000 or via support@shopease.example, available Monday to Friday from 9 AM to 6 PM.",supported
+20,4,"Customer support can also be reached via live chat on www.shopease.example by choosing ""Talk to an agent"".",supported
+20,5,Customer support can help with the rest of your request.,supported
+21,1,Hello!,not_factual
+21,2,Thank you for shopping with ShopEase.,supported
+21,3,You can easily buy several articles by adding them to your cart and proceeding to checkout.,unsupported
+21,4,To save multiple addresses for your deliveries:,supported
+21,5,Sign in to your account and go to Account Settings.,supported
+21,6,Select Saved Addresses and click Add a New Address (remember to include your PIN code and contact number).,supported
+21,7,Tick Make default if you want it used automatically.,supported
+21,8,You can save several addresses and choose the right one when placing your order.,supported
+21,9,We deliver across India.,supported
+21,10,"If you need any further assistance, please let us know!",supported
+21,11,"Best regards,",not_factual
+21,12,ShopEase Support Team,supported
+22,1,Hello!,not_factual
+22,2,"ShopEase accepts the following payment methods: credit and debit cards (Visa, Mastercard, and RuPay), UPI (pay from any UPI app using your UPI ID or a QR code), net banking for major Indian banks, and cash on delivery for standard delivery orders up to ₹5,000.",supported
+22,3,All prices are in rupees (₹).,supported
+22,4,"If a payment method is not shown at checkout, it may not be available for your order, and you can try another method or contact customer support.",supported
+23,1,"Hello,",not_factual
+23,2,We are sorry to hear you are experiencing a signup error.,supported
+23,3,"To help us resolve this, please contact our customer support team directly at +91 00000 00000, via email at support@shopease.example, or through live chat on our website (Monday to Friday, 9 AM to 6 PM).",supported
+23,4,"Please provide a short description of the error you are encountering, and our team will be happy to assist you in getting your profile set up.",not_factual
+23,5,"Best regards,",not_factual
+23,6,ShopEase Support Team,supported
+24,1,Hello!,not_factual
+24,2,"If you are experiencing an issue with your registration, we are here to help.",supported
+24,3,"You can contact ShopEase customer support Monday to Friday, 9 AM to 6 PM, using any of the following methods:",supported
+24,4,Phone: +91 00000 00000,supported
+24,5,Email: support@shopease.example,supported
+24,6,Live Chat: www.shopease.example,supported
+24,7,"Please provide a short description of the registration issue you are facing, and our support team will be happy to assist you.",not_factual
+24,8,"Best regards,",not_factual
+24,9,ShopEase Support Team,supported
+25,1,Hello!,not_factual
+25,2,"If an item is out of stock, it cannot be added to the cart.",supported
+25,3,"If your payment fails, please see the payment problems guide.",supported
+25,4,"For any other problem with placing an order, you can contact customer support at +91 00000 00000 or support@shopease.example, available Monday to Friday, 9 AM to 6 PM.",supported
+26,1,Hello!,not_factual
+26,2,Thank you for contacting ShopEase.,supported
+26,3,"Regarding your question about our payment options, we do not have specific details listed in our current support passages.",supported
+26,4,"If you need further assistance with making a purchase or have any other questions, please feel free to reach out to our customer support team at +91 00000 00000 or email us at support@shopease.example.",supported
+26,5,"We are available Monday to Friday, from 9 AM to 6 PM, and we will be happy to help you!",supported
+26,6,"Best regards,",not_factual
+26,7,ShopEase Support Team,supported
+27,1,"If you are experiencing payment problems, please check your card details, balance or limit, and your internet connection, or try another payment method like UPI or net banking.",supported
+27,2,"If a payment is still processing, wait a few minutes before trying again.",supported
+27,3,"For duplicate or unauthorized charges, please contact customer support immediately at +91 00000 00000 or support@shopease.example (Monday to Friday, 9 AM to 6 PM).",supported
+27,4,"You can also make a complaint about a payment by signing in to the ShopEase customer portal, going to My Orders, selecting the order, and choosing Report a problem, or by contacting customer support via phone, email, or live chat on www.shopease.example.",supported
+27,5,Never share your card PIN or OTP with anyone.,supported
+28,1,Hello!,not_factual
+28,2,You can check when your package is going to arrive by following these steps:,supported
+28,3,Sign in to the ShopEase customer portal and open My Orders.,supported
+28,4,Select your order and click Track Order.,supported
+28,5,You can also find the estimated delivery date on your order page and in your dispatch email.,supported
+28,6,"Once your order is dispatched, you will receive a tracking number via email.",supported
+28,7,"If you need further assistance, please contact customer support at +91 00000 00000 or support@shopease.example (Monday to Friday, 9 AM to 6 PM).",supported
+28,8,"Best regards,",not_factual
+28,9,ShopEase Support,supported
+29,1,"You can speak to a live agent by calling the phone line at +91 00000 00000 or by using the ""Talk to an agent"" option in the live chat on www.shopease.example.",supported
+30,1,Hello!,not_factual
+30,2,We would be delighted to help you make a purchase on ShopEase.,supported
+30,3,"To buy an item, simply browse our website, add the desired products to your shopping cart, and proceed to checkout.",unsupported
+30,4,"If you need any assistance finding a specific item or completing your order, please feel free to reach out.",supported
+30,5,"You can also contact our customer support team at +91 00000 00000 or via email at support@shopease.example (Monday to Friday, 9 AM to 6 PM).",supported
+30,6,Happy shopping!,not_factual
+31,1,Hello!,not_factual
+31,2,"To update your delivery address, please follow these steps:",supported
+31,3,Sign in to the ShopEase customer portal.,supported
+31,4,Go to Account Settings and select Saved Addresses (delivery addresses are managed separately here).,supported
+31,5,Update your address and save the changes.,unsupported
+31,6,"If you need any further assistance, please feel free to contact our customer support at +91 00000 00000 or support@shopease.example (Monday to Friday, 9 AM to 6 PM).",supported
+31,7,"Best regards,",not_factual
+31,8,ShopEase Support,supported
+32,1,"If something went wrong with your payment, you can make a complaint at any time.",supported
+32,2,"You can do this by signing in to the ShopEase customer portal, going to My Orders, selecting the order, and choosing Report a problem.",supported
+32,3,"Alternatively, you can contact customer support at +91 00000 00000, via support@shopease.example, or through live chat on www.shopease.example, available Monday to Friday from 9 AM to 6 PM.",supported
+33,1,You can see the estimated delivery date on the order page and in your dispatch email.,supported
+33,2,"Additionally, you can track the status of your order using the Track Order feature.",supported
+34,1,"Hello,",not_factual
+34,2,Thank you for contacting ShopEase support.,supported
+34,3,"Regarding your query, our available payment methods are processed securely through the ShopEase checkout.",unsupported
+34,4,"If you need assistance with a specific transaction or payment issue, please reach out to us at support@shopease.example or call +91 00000 00000 (Monday to Friday, 9 AM to 6 PM) with your order details so we can assist you further.",supported
+34,5,"Best regards,",not_factual
+34,6,ShopEase Support Team,supported
+35,1,Hello!,not_factual
+35,2,Orders placed before 12 PM on a business day are dispatched the same day.,supported
+35,3,"Once your order status shows Dispatched, you can check its delivery status in the ShopEase customer portal under My Orders.",unsupported
+35,4,"If you need further assistance with your delivery, please contact our customer support at +91 00000 00000 or support@shopease.example (Monday to Friday, 9 AM to 6 PM) and quote your order number.",supported
+35,5,"Best regards,",not_factual
+35,6,ShopEase Support Team,supported
+36,1,"ShopEase accepts credit and debit cards (Visa, Mastercard, and RuPay), UPI (via any UPI app using your UPI ID or QR code), net banking for major Indian banks, and cash on delivery for standard delivery orders up to ₹5,000.",supported
+36,2,All prices are listed in rupees (₹).,supported
+36,3,"If a payment method does not appear at checkout, it may be unavailable for your order, and you can try an alternative or contact customer support.",supported
+37,1,"You can track the progress of your refund by signing in, opening My Orders, selecting your order, and clicking Refund Status.",supported
+37,2,"If you need further assistance with your purchase, customer support can help.",supported
+38,1,Hello!,not_factual
+38,2,"To see available payment methods, you can view them at checkout before you complete your payment.",unsupported
+38,3,"If a payment fails, you can try checking your card details, balance, internet connection, or try another payment method such as UPI or net banking.",supported
+38,4,"If you need further assistance, please feel free to contact our customer support at +91 00000 00000 or support@shopease.example (Monday to Friday, 9 AM to 6 PM).",supported
+38,5,"Best regards,",not_factual
+38,6,ShopEase Support,supported
+39,1,The estimated delivery date is shown on your order page under My Orders and in your dispatch email.,supported
+39,2,Deliveries to remote areas can take up to 2 additional business days.,supported
+40,1,Hello!,not_factual
+40,2,"If you experienced an issue with an online payment, you can easily file a complaint at any time.",supported
+40,3,To report the problem:,supported
+40,4,"Sign in to the ShopEase customer portal, go to My Orders, select your order, and choose Report a problem.",supported
+40,5,"Or, contact our customer support via phone at +91 00000 00000, email at support@shopease.example, or via live chat on our website (Monday to Friday, 9 AM to 6 PM).",supported
+40,6,Please ensure you include your order number and a brief description of what happened.,supported
+40,7,We will confirm receipt within 1 business day and provide an outcome within 3 business days.,supported
+40,8,Let us know if you need any further assistance!,supported
+40,9,"Best regards,",not_factual
+40,10,ShopEase Support Team,supported

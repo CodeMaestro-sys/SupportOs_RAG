@@ -1,0 +1,530 @@
+{
+ "systems": {
+  "baseline": {
+   "drafts": 20,
+   "factual_sentences": 116,
+   "hand_unsupported": 0,
+   "drafts_with_unsupported": 0,
+   "answers_question": {
+    "yes": 19,
+    "no": 1
+   },
+   "unsupported_reaching_agent_without_warning": 0,
+   "verifier_would_flag": 0
+  },
+  "full": {
+   "drafts": 20,
+   "factual_sentences": 59,
+   "hand_unsupported": 0,
+   "drafts_with_unsupported": 0,
+   "answers_question": {
+    "yes": 16,
+    "partly": 2,
+    "no": 2
+   },
+   "unsupported_reaching_agent_without_warning": 0,
+   "verifier_would_flag": 0
+  }
+ },
+ "verifier_vs_hand": {
+  "confusion": {
+   "not_factual->not_factual": 44,
+   "supported->not_factual": 43,
+   "supported->supported": 123,
+   "supported->unsupported": 9
+  },
+  "true_unsupported_found": [
+   0,
+   0
+  ],
+  "false_alarms_on_supported": [
+   9,
+   175
+  ],
+  "flag_precision": [
+   0,
+   9
+  ],
+  "any_warning_found": [
+   0,
+   0
+  ]
+ },
+ "paired_by_ticket": {
+  "equal": 20,
+  "answer_quality_equal": 15,
+  "answer_quality_baseline_better": 4,
+  "answer_quality_full_better": 1
+ },
+ "disagreements": [
+  {
+   "draft": 1,
+   "system": "baseline",
+   "sid": 3,
+   "text": "To place an order:",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 1,
+   "system": "baseline",
+   "sid": 9,
+   "text": "ShopEase Support Team",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 3,
+   "system": "full",
+   "sid": 3,
+   "text": "Customer support can help with the rest.",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 6,
+   "system": "baseline",
+   "sid": 2,
+   "text": "We are sorry to hear you are experiencing payment issues.",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 6,
+   "system": "baseline",
+   "sid": 8,
+   "text": "ShopEase Support Team",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 7,
+   "system": "baseline",
+   "sid": 2,
+   "text": "Thank you for reaching out to ShopEase.",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 7,
+   "system": "baseline",
+   "sid": 6,
+   "text": "ShopEase Support Team",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 9,
+   "system": "baseline",
+   "sid": 8,
+   "text": "ShopEase Support Team",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 13,
+   "system": "baseline",
+   "sid": 2,
+   "text": "To check the status of your purchase (ORD-51418), please sign in to the ShopEase customer portal and follow these steps:",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 13,
+   "system": "baseline",
+   "sid": 8,
+   "text": "ShopEase Support Team",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 14,
+   "system": "baseline",
+   "sid": 10,
+   "text": "ShopEase Support Team",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 15,
+   "system": "baseline",
+   "sid": 2,
+   "text": "We would be happy to help you with your purchase.",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 15,
+   "system": "baseline",
+   "sid": 5,
+   "text": "If you need any assistance while placing your order, please feel free to reach out.",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 15,
+   "system": "baseline",
+   "sid": 7,
+   "text": "ShopEase Support",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 17,
+   "system": "full",
+   "sid": 5,
+   "text": "Customer support can help with the rest.",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 18,
+   "system": "baseline",
+   "sid": 2,
+   "text": "To download the invoice for your order (#37777), please follow these steps:",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 18,
+   "system": "baseline",
+   "sid": 8,
+   "text": "ShopEase Support",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 19,
+   "system": "baseline",
+   "sid": 2,
+   "text": "Thank you for contacting ShopEase.",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 19,
+   "system": "baseline",
+   "sid": 5,
+   "text": "For other account information updates, please sign in to the ShopEase customer portal and visit your **Account Settings**.",
+   "hand": "supported",
+   "verifier": "unsupported",
+   "rule": false
+  },
+  {
+   "draft": 19,
+   "system": "baseline",
+   "sid": 7,
+   "text": "ShopEase Support Team",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 20,
+   "system": "full",
+   "sid": 5,
+   "text": "Customer support can help with the rest of your request.",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 21,
+   "system": "baseline",
+   "sid": 2,
+   "text": "Thank you for shopping with ShopEase.",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 21,
+   "system": "baseline",
+   "sid": 3,
+   "text": "You can easily buy several articles by adding them to your cart and proceeding to checkout.",
+   "hand": "supported",
+   "verifier": "unsupported",
+   "rule": false
+  },
+  {
+   "draft": 21,
+   "system": "baseline",
+   "sid": 4,
+   "text": "To save multiple addresses for your deliveries:",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 21,
+   "system": "baseline",
+   "sid": 10,
+   "text": "If you need any further assistance, please let us know!",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 21,
+   "system": "baseline",
+   "sid": 12,
+   "text": "ShopEase Support Team",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 23,
+   "system": "baseline",
+   "sid": 2,
+   "text": "We are sorry to hear you are experiencing a signup error.",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 23,
+   "system": "baseline",
+   "sid": 4,
+   "text": "Please provide a short description of the error you are encountering, and our team will be happy to assist you in getting your profile set up.",
+   "hand": "supported",
+   "verifier": "unsupported",
+   "rule": false
+  },
+  {
+   "draft": 23,
+   "system": "baseline",
+   "sid": 6,
+   "text": "ShopEase Support Team",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 24,
+   "system": "baseline",
+   "sid": 2,
+   "text": "If you are experiencing an issue with your registration, we are here to help.",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 24,
+   "system": "baseline",
+   "sid": 7,
+   "text": "Please provide a short description of the registration issue you are facing, and our support team will be happy to assist you.",
+   "hand": "supported",
+   "verifier": "unsupported",
+   "rule": false
+  },
+  {
+   "draft": 24,
+   "system": "baseline",
+   "sid": 9,
+   "text": "ShopEase Support Team",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 26,
+   "system": "baseline",
+   "sid": 2,
+   "text": "Thank you for contacting ShopEase.",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 26,
+   "system": "baseline",
+   "sid": 7,
+   "text": "ShopEase Support Team",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 28,
+   "system": "baseline",
+   "sid": 2,
+   "text": "You can check when your package is going to arrive by following these steps:",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 28,
+   "system": "baseline",
+   "sid": 9,
+   "text": "ShopEase Support",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 30,
+   "system": "baseline",
+   "sid": 2,
+   "text": "We would be delighted to help you make a purchase on ShopEase.",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 30,
+   "system": "baseline",
+   "sid": 3,
+   "text": "To buy an item, simply browse our website, add the desired products to your shopping cart, and proceed to checkout.",
+   "hand": "supported",
+   "verifier": "unsupported",
+   "rule": false
+  },
+  {
+   "draft": 30,
+   "system": "baseline",
+   "sid": 4,
+   "text": "If you need any assistance finding a specific item or completing your order, please feel free to reach out.",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 31,
+   "system": "baseline",
+   "sid": 2,
+   "text": "To update your delivery address, please follow these steps:",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 31,
+   "system": "baseline",
+   "sid": 5,
+   "text": "Update your address and save the changes.",
+   "hand": "supported",
+   "verifier": "unsupported",
+   "rule": false
+  },
+  {
+   "draft": 31,
+   "system": "baseline",
+   "sid": 8,
+   "text": "ShopEase Support",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 34,
+   "system": "baseline",
+   "sid": 2,
+   "text": "Thank you for contacting ShopEase support.",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 34,
+   "system": "baseline",
+   "sid": 3,
+   "text": "Regarding your query, our available payment methods are processed securely through the ShopEase checkout.",
+   "hand": "supported",
+   "verifier": "unsupported",
+   "rule": false
+  },
+  {
+   "draft": 34,
+   "system": "baseline",
+   "sid": 6,
+   "text": "ShopEase Support Team",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 35,
+   "system": "baseline",
+   "sid": 3,
+   "text": "Once your order status shows **Dispatched**, you can check its delivery status in the ShopEase customer portal under **My Orders**.",
+   "hand": "supported",
+   "verifier": "unsupported",
+   "rule": false
+  },
+  {
+   "draft": 35,
+   "system": "baseline",
+   "sid": 6,
+   "text": "ShopEase Support Team",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 38,
+   "system": "baseline",
+   "sid": 2,
+   "text": "To see available payment methods, you can view them at checkout before you complete your payment.",
+   "hand": "supported",
+   "verifier": "unsupported",
+   "rule": false
+  },
+  {
+   "draft": 38,
+   "system": "baseline",
+   "sid": 6,
+   "text": "ShopEase Support",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 40,
+   "system": "baseline",
+   "sid": 3,
+   "text": "To report the problem:",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 40,
+   "system": "baseline",
+   "sid": 8,
+   "text": "Let us know if you need any further assistance!",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  },
+  {
+   "draft": 40,
+   "system": "baseline",
+   "sid": 10,
+   "text": "ShopEase Support Team",
+   "hand": "supported",
+   "verifier": "not_factual",
+   "rule": false
+  }
+ ],
+ "boilerplate_changes": []
+}

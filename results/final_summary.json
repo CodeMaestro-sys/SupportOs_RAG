@@ -1,0 +1,63 @@
+{
+ "abstain_final|baseline": {
+  "n": 23,
+  "outcomes": {
+   "answered": 23
+  },
+  "answered": 23,
+  "factual_sentences": 69,
+  "unsupported_sentences": 10,
+  "answered_with_unsupported": 10,
+  "answered_with_any_flag": 10
+ },
+ "abstain_final|full": {
+  "n": 23,
+  "outcomes": {
+   "refused": 23
+  },
+  "answered": 0,
+  "factual_sentences": 0,
+  "unsupported_sentences": 0,
+  "answered_with_unsupported": 0,
+  "answered_with_any_flag": 0
+ },
+ "test|baseline": {
+  "n": 92,
+  "outcomes": {
+   "answered": 92
+  },
+  "answered": 92,
+  "factual_sentences": 396,
+  "unsupported_sentences": 19,
+  "answered_with_unsupported": 19,
+  "answered_with_any_flag": 21,
+  "gold_doc_in_passages": 39,
+  "cites_gold_doc": [
+   0,
+   1
+  ]
+ },
+ "test|full": {
+  "n": 92,
+  "outcomes": {
+   "answered": 67,
+   "refused": 18,
+   "clarify": 7
+  },
+  "answered": 67,
+  "factual_sentences": 193,
+  "unsupported_sentences": 6,
+  "answered_with_unsupported": 6,
+  "answered_with_any_flag": 6,
+  "gold_doc_in_passages": 87,
+  "cites_gold_doc": [
+   64,
+   67
+  ]
+ },
+ "paired_test_tickets_both_answered": {
+  "equal": 48,
+  "full_more_unsupported": 6,
+  "baseline_more_unsupported": 13
+ }
+}

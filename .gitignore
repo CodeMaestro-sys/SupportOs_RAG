@@ -4,6 +4,7 @@
 # data that can be rebuilt (and the dataset's license says to be careful about sharing it)
 data/raw/
 data/processed/
+data/processed_backup/
 
 # databases and cache, which are rebuilt by scripts or are private
 *.db

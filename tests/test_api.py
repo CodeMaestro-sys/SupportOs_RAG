@@ -242,3 +242,11 @@ def test_similar_for_missing_ticket_is_404_and_bad_k_is_400(client):
     assert client.get("/tickets/999/similar").status_code == 404
     tid = new_ticket(client)
     assert client.get(f"/tickets/{tid}/similar?k=0").status_code == 400
+
+
+def test_api_key_is_required_when_configured(client, monkeypatch):
+    monkeypatch.setenv("SUPPORTOPS_API_KEY", "secret")
+    assert client.get("/tickets").status_code == 401
+    assert client.get("/tickets", headers={"X-API-Key": "wrong"}).status_code == 401
+    assert client.get("/tickets", headers={"X-API-Key": "secret"}).status_code == 200
+    assert client.get("/health").status_code == 200

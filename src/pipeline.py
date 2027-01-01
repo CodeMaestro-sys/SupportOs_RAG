@@ -5,7 +5,7 @@ import re
 import threading
 
 from drafting import SYSTEM_C, draft, outcome
-from verification import strict_rule_flags, verify
+from verification import VERIFY_CITATIONS_SYSTEM, citation_ok, strict_rule_flags, verify
 
 PROMPT_VERSION = "C"
 
@@ -73,8 +73,10 @@ class Pipeline:
             kind = outcome(d)
             sentences = []
             if kind == "answered":
-                for item in verify(self.verifier, d, query):
+                for item in verify(self.verifier, d, query, system=VERIFY_CITATIONS_SYSTEM):
                     label = item["llm_label"]
+                    if label == "supported" and not citation_ok(item["sentence"], item["support"]):
+                        label = "miscited"
                     if _norm(item["sentence"]) in EXEMPT:
                         label = "not_factual"
                     sentences.append({"id": item["id"], "text": item["sentence"], "label": label,

@@ -1,5 +1,7 @@
 import re
 
+from verification import only_questions
+
 FLOOR = 0.0    # retrieval score floor from the abstain experiment (answerable 5th percentile)
 
 SYSTEM = """You are a support assistant for ShopEase, an online store. You write draft replies that a human support agent will review before sending.
@@ -45,7 +47,7 @@ SYSTEM_C = SYSTEM_B + (" 5. If the message is too vague, or could mean more than
 def outcome(o):
     if o["abstained"]:
         return "refused"
-    if not o["cited"] and "?" in o["draft"]:
+    if not o["cited"] and only_questions(o["draft"]):
         return "clarify"
     return "answered"
 

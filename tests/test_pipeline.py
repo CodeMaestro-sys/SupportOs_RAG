@@ -22,7 +22,7 @@ class FakeLLM:
     def generate(self, prompt, system=None):
         self.calls += 1
         if self.labels is not None:                                     # acting as the verifier
-            return json.dumps([{"id": i, "label": lab, "passage": None} for i, lab in enumerate(self.labels, 1)])
+            return json.dumps([{"id": i, "label": lab, "passage": None, "passages": [1]} for i, lab in enumerate(self.labels, 1)])
         return self.text                                                # acting as the drafter
 
 
@@ -91,3 +91,31 @@ def test_similar_tickets_come_from_the_past_ticket_index_and_are_rounded():
 def test_similar_tickets_without_an_index_is_an_empty_list():
     pipe, _, _ = make("x")
     assert pipe.similar("anything") == []
+
+
+class JsonVerifier(FakeLLM):
+    def __init__(self, reply):
+        super().__init__()
+        self.reply = reply
+
+    def generate(self, prompt, system=None):
+        return self.reply
+
+
+def run_with(draft_text, verifier_reply):
+    return Pipeline(FakeRetriever(), FakeLLM(text=draft_text), JsonVerifier(verifier_reply)).run("cancel")
+
+
+def test_wrong_citation_is_marked_miscited():
+    reply = '[{"id": 1, "label": "supported", "passages": [1]}]'
+    assert run_with("You can cancel before dispatch [2].", reply)["sentences"][0]["label"] == "miscited"
+    assert run_with("You can cancel before dispatch [1].", reply)["sentences"][0]["label"] == "supported"
+
+
+def test_unreadable_verifier_reply_is_not_treated_as_safe():
+    assert run_with("You can cancel [1].", "oops")["sentences"][0]["label"] == "unparsed"
+
+
+def test_uncited_claim_ending_in_a_question_is_still_verified():
+    out = run_with("Refunds are instant. Anything else?", "[]")
+    assert out["outcome"] == "answered" and len(out["sentences"]) == 2

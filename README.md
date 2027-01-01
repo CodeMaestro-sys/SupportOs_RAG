@@ -1,7 +1,7 @@
 # SupportOps: evidence-backed reply drafting for support agents
 
-<!-- After you push, add the build badge here, replacing USER and REPO:
-![tests](https://github.com/USER/REPO/actions/workflows/tests.yml/badge.svg) -->
+
+![tests](https://github.com/CodeMaestro-sys/SupportOs_RAG/actions/workflows/tests.yml/badge.svg) 
 
 SupportOps helps a support agent at a small online store answer repetitive customer questions. It retrieves the relevant
 passages of the store's policy documents, drafts a reply that cites them, **checks every sentence of the draft against

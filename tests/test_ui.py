@@ -6,13 +6,13 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "ui"))
+sys.path.insert(0, str(ROOT / "UI"))
 pytest.importorskip("streamlit")
 from streamlit.testing.v1 import AppTest
 
 import api_client
 
-APP = str(ROOT / "ui" / "streamlit_app.py")
+APP = str(ROOT / "UI" / "streamlit_app.py")
 
 SUPPORTED = {"id": 1, "text": "You can cancel an order before it is dispatched [1].", "label": "supported", "rule_flags": []}
 UNSUPPORTED = {"id": 2, "text": "You also get a 10% discount [1].", "label": "unsupported", "rule_flags": ["10"]}

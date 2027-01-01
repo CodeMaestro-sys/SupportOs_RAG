@@ -5,17 +5,21 @@ then open http://127.0.0.1:8000/docs
 import difflib
 import json
 import logging
+import os
+import secrets
 from contextlib import asynccontextmanager
 from datetime import datetime, timezone
 from typing import Literal
 
-from fastapi import Depends, FastAPI, HTTPException
+from fastapi import Depends, FastAPI, Header, HTTPException
+from dotenv import load_dotenv
 from pydantic import BaseModel, Field
 
 import app_db
 from textutil import to_customer_text
 
 log = logging.getLogger("supportops")
+load_dotenv()
 VALID_STATUSES = {"open", "in_review", "resolved"}
 
 
@@ -27,7 +31,14 @@ async def lifespan(app):
     yield
 
 
-app = FastAPI(title="SupportOps API", version="0.5", lifespan=lifespan)
+def require_api_key(x_api_key: str | None = Header(default=None)):
+    """Check the X-API-Key header. If SUPPORTOPS_API_KEY is not set (local development), access is open."""
+    expected = os.getenv("SUPPORTOPS_API_KEY")
+    if expected and not secrets.compare_digest((x_api_key or "").encode(), expected.encode()):
+        raise HTTPException(status_code=401, detail="Missing or wrong API key")
+
+
+app = FastAPI(title="SupportOps API", version="0.6", lifespan=lifespan)
 
 _pipeline = None
 
@@ -83,7 +94,7 @@ class SimilarOut(BaseModel):
 class Sentence(BaseModel):
     id: int
     text: str
-    label: str                  # supported, unsupported or not_factual
+    label: str                  # supported, unsupported, not_factual, miscited or unparsed
     rule_flags: list[str]       # numbers or contact details found in no passage
 
 
@@ -143,7 +154,7 @@ def health():
     return {"status": "ok"}
 
 
-@app.post("/tickets", response_model=TicketOut, status_code=201)
+@app.post("/tickets", response_model=TicketOut, status_code=201, dependencies=[Depends(require_api_key)])
 def create_ticket(body: TicketIn, db=Depends(get_db)):
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     cur = db.execute("INSERT INTO support_tickets (query, status, created_at) VALUES (?, 'open', ?)",
@@ -152,7 +163,7 @@ def create_ticket(body: TicketIn, db=Depends(get_db)):
     return fetch_ticket(db, cur.lastrowid)
 
 
-@app.get("/tickets", response_model=list[TicketOut])
+@app.get("/tickets", response_model=list[TicketOut], dependencies=[Depends(require_api_key)])
 def list_tickets(status: str | None = None, db=Depends(get_db)):
     if status is not None and status not in VALID_STATUSES:
         raise HTTPException(status_code=400, detail=f"status must be one of {sorted(VALID_STATUSES)}")
@@ -163,12 +174,12 @@ def list_tickets(status: str | None = None, db=Depends(get_db)):
     return [dict(r) for r in rows]
 
 
-@app.get("/tickets/{ticket_id}", response_model=TicketOut)
+@app.get("/tickets/{ticket_id}", response_model=TicketOut, dependencies=[Depends(require_api_key)])
 def get_ticket(ticket_id: int, db=Depends(get_db)):
     return fetch_ticket(db, ticket_id)
 
 
-@app.post("/tickets/{ticket_id}/draft", response_model=DraftOut, status_code=201)
+@app.post("/tickets/{ticket_id}/draft", response_model=DraftOut, status_code=201, dependencies=[Depends(require_api_key)])
 def create_draft(ticket_id: int, db=Depends(get_db), pipeline=Depends(get_pipeline)):
     ticket = fetch_ticket(db, ticket_id)
     if ticket["status"] == "resolved":
@@ -190,7 +201,7 @@ def create_draft(ticket_id: int, db=Depends(get_db), pipeline=Depends(get_pipeli
     return draft_row_to_dict(row)
 
 
-@app.get("/tickets/{ticket_id}/draft", response_model=DraftOut)
+@app.get("/tickets/{ticket_id}/draft", response_model=DraftOut, dependencies=[Depends(require_api_key)])
 def latest_draft(ticket_id: int, db=Depends(get_db)):
     fetch_ticket(db, ticket_id)
     row = db.execute("SELECT * FROM drafts WHERE ticket_id = ? ORDER BY draft_id DESC LIMIT 1", (ticket_id,)).fetchone()
@@ -199,7 +210,7 @@ def latest_draft(ticket_id: int, db=Depends(get_db)):
     return draft_row_to_dict(row)
 
 
-@app.post("/tickets/{ticket_id}/resolve", response_model=ResolutionOut, status_code=201)
+@app.post("/tickets/{ticket_id}/resolve", response_model=ResolutionOut, status_code=201, dependencies=[Depends(require_api_key)])
 def resolve_ticket(ticket_id: int, body: ResolveIn, db=Depends(get_db)):
     ticket = fetch_ticket(db, ticket_id)
     if ticket["status"] == "resolved":
@@ -240,7 +251,7 @@ def resolve_ticket(ticket_id: int, body: ResolveIn, db=Depends(get_db)):
     return dict(db.execute("SELECT * FROM resolutions WHERE resolution_id = ?", (cur.lastrowid,)).fetchone())
 
 
-@app.get("/tickets/{ticket_id}/resolution", response_model=ResolutionOut)
+@app.get("/tickets/{ticket_id}/resolution", response_model=ResolutionOut, dependencies=[Depends(require_api_key)])
 def get_resolution(ticket_id: int, db=Depends(get_db)):
     fetch_ticket(db, ticket_id)
     row = db.execute("SELECT * FROM resolutions WHERE ticket_id = ? ORDER BY resolution_id DESC LIMIT 1",
@@ -250,7 +261,7 @@ def get_resolution(ticket_id: int, db=Depends(get_db)):
     return dict(row)
 
 
-@app.get("/tickets/{ticket_id}/similar", response_model=list[SimilarOut])
+@app.get("/tickets/{ticket_id}/similar", response_model=list[SimilarOut], dependencies=[Depends(require_api_key)])
 def similar_tickets(ticket_id: int, k: int = 3, db=Depends(get_db), pipeline=Depends(get_pipeline)):
     ticket = fetch_ticket(db, ticket_id)
     if not 1 <= k <= 10:

@@ -1,5 +1,5 @@
 """Agent review screen.  Start the API first, then from the project root run:
-    python -m streamlit run ui/streamlit_app.py
+    python -m streamlit run UI/streamlit_app.py
 """
 import html
 import re
@@ -15,6 +15,8 @@ STATUS_ICON = {"open": "🟠", "in_review": "🟡", "resolved": "🟢"}
 SENTENCE_STYLE = {                       # background, border, caption
     "supported": ("#e6f4ea", "#137333", "supported by the evidence"),
     "unsupported": ("#fce8e6", "#c5221f", "NOT supported by the evidence, check before sending"),
+    "miscited": ("#fef7e0", "#b06000", "cited passage does not support this, check before sending"),
+    "unparsed": ("#fef7e0", "#b06000", "could not be checked, check before sending"),
     "not_factual": ("#f1f3f4", "#9aa0a6", "general sentence"),
 }
 
@@ -28,7 +30,7 @@ def to_html(text):
 
 
 def render_sentence(sentence):
-    background, border, caption = SENTENCE_STYLE.get(sentence["label"], SENTENCE_STYLE["not_factual"])
+    background, border, caption = SENTENCE_STYLE.get(sentence["label"], SENTENCE_STYLE["unparsed"])
     flags = ""
     if sentence["rule_flags"]:
         found = ", ".join(html.escape(f) for f in sentence["rule_flags"])
@@ -133,13 +135,14 @@ else:
 st.caption(f"Drafted by {draft['model']}, checked by {draft['verifier_model']}, prompt {draft['prompt_version']}")
 
 sentences = draft["sentences"]
-needs_check = any(s["label"] == "unsupported" or s["rule_flags"] for s in sentences)
+needs_check = any(s["label"] not in ("supported", "not_factual") or s["rule_flags"] for s in sentences)
+needs_check = needs_check or (outcome == "answered" and not sentences)
 if sentences:
     unsupported = sum(s["label"] == "unsupported" for s in sentences)
     if unsupported:
         st.error(f"{unsupported} sentence(s) are not supported by the evidence.")
     elif needs_check:
-        st.warning("A number or contact detail was not found in the evidence. Check the flagged sentences.")
+        st.warning("Some sentences could not be confirmed. Check the flagged sentences.")
     else:
         st.success("Every factual sentence is backed by the evidence.")
     for s in sentences:
@@ -157,7 +160,7 @@ with left:
     action = decide_action(draft, text, discarded)
 
     confirmed = True
-    if action == "accepted" and needs_check:
+    if action != "rejected" and needs_check:
         confirmed = st.checkbox("I have checked the flagged sentences against the evidence",
                                 key=f"confirm_{draft['draft_id']}")
 

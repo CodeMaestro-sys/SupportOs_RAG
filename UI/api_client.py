@@ -2,6 +2,9 @@
 import os
 
 import httpx
+from dotenv import load_dotenv
+
+load_dotenv()
 
 BASE_URL = os.getenv("SUPPORTOPS_API", "http://127.0.0.1:8000")
 
@@ -14,8 +17,10 @@ class ApiError(Exception):
 
 
 def _request(method, path, json=None, timeout=30.0):
+    key = os.getenv("SUPPORTOPS_API_KEY")
+    headers = {"X-API-Key": key} if key else {}
     try:
-        r = httpx.request(method, BASE_URL + path, json=json, timeout=timeout)
+        r = httpx.request(method, BASE_URL + path, json=json, headers=headers, timeout=timeout)
     except httpx.HTTPError as e:
         raise ApiError(0, f"Cannot reach the API at {BASE_URL}. Is the server running? ({type(e).__name__})")
     if r.status_code >= 400:

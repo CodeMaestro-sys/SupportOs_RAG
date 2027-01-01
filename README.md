@@ -1,7 +1,7 @@
 # SupportOps: evidence-backed reply drafting for support agents
 
-
 ![tests](https://github.com/CodeMaestro-sys/SupportOs_RAG/actions/workflows/tests.yml/badge.svg) 
+
 
 SupportOps helps a support agent at a small online store answer repetitive customer questions. It retrieves the relevant
 passages of the store's policy documents, drafts a reply that cites them, **checks every sentence of the draft against
@@ -15,6 +15,7 @@ a measured evaluation against a baseline.
 
 
 ![Review screen](C:\Users\User\Desktop\ML PROJECTS\RAG\docs\screenshot\review_screen.png) 
+ 
 
 ## The problem
 
@@ -137,7 +138,7 @@ Start the two servers in two terminals:
 
 ```bash
 python -m uvicorn api:app --reload --app-dir src      # API: http://127.0.0.1:8000/docs
-python -m streamlit run ui/streamlit_app.py           # review screen: http://localhost:8501
+python -m streamlit run UI/streamlit_app.py           # review screen: http://localhost:8501
 ```
 
 Run the tests (91; they use fake models, so they need no API key and run in seconds):
@@ -180,7 +181,7 @@ Application data (tickets, drafts, resolutions) lives in `data/app.db`; the refe
 
 ```
 src/        retrieval, drafting, verification, pipeline, API, databases
-ui/         Streamlit review screen and its API client
+UI/         Streamlit review screen and its API client
 scripts/    data pipeline (download, split, clean, load, manifest), evaluation and analysis scripts
 tests/      91 pytest tests (fake models, no network)
 data/docs/  the 18 policy documents and the intent-to-document mapping

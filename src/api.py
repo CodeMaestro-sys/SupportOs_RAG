@@ -259,8 +259,12 @@ def get_resolution(ticket_id: int, db=Depends(get_db)):
 
 
 @app.get("/tickets/{ticket_id}/similar", response_model=list[SimilarOut], dependencies=[Depends(require_api_key)])
-def similar_tickets(ticket_id: int, k: int = 3, db=Depends(get_db), pipeline=Depends(get_pipeline)):
+def similar_tickets(ticket_id: int, k: int = 3, db=Depends(get_db)):
+    if os.getenv("SUPPORTOPS_SIMILAR", "").lower() == "off":     # used by the online demo to start faster
+        fetch_ticket(db, ticket_id)
+        return []
     ticket = fetch_ticket(db, ticket_id)
+    pipeline = app.dependency_overrides.get(get_pipeline, get_pipeline)()
     if not 1 <= k <= 10:
         raise HTTPException(status_code=400, detail="k must be between 1 and 10")
     try:

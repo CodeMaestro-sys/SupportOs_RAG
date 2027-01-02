@@ -1,5 +1,5 @@
 # SupportOps: evidence-backed reply drafting for support agents
-![Live demo](https://supportosrag-qugnbj75pcuwkgapv55uzg.streamlit.app/)
+[Live demo](https://supportosrag-qugnbj75pcuwkgapv55uzg.streamlit.app/)
 
 ![tests](https://github.com/CodeMaestro-sys/SupportOs_RAG/actions/workflows/tests.yml/badge.svg) 
 
@@ -51,6 +51,7 @@ flowchart LR
 ```
 
 ## Results
+Results were measured before the later verification changes.
 
 The table below was measured on a held-out test split that was not touched during development, with all settings
 frozen before the run. The baseline is BM25 over whole documents (top 2), a plain prompt, no citations, no abstaining,
@@ -190,7 +191,6 @@ results/    measurements, labels, the data manifest and the adjudication trail
 ```
 
 ## Evaluation scripts
-Results were measured before the later verification changes.
 
 | Script | What it does |
 |---|---|

@@ -1,4 +1,5 @@
 # SupportOps: evidence-backed reply drafting for support agents
+![Live demo](https://supportosrag-qugnbj75pcuwkgapv55uzg.streamlit.app/)
 
 ![tests](https://github.com/CodeMaestro-sys/SupportOs_RAG/actions/workflows/tests.yml/badge.svg) 
 
@@ -14,7 +15,7 @@ drafting pipeline, a verification step, a REST API with a database, a review scr
 a measured evaluation against a baseline.
 
 
-![Review screen](C:\Users\User\Desktop\ML PROJECTS\RAG\docs\screenshot\review_screen.png) 
+![Review screen](docs/screenshot/review_screen.png)
  
 
 ## The problem
@@ -141,7 +142,7 @@ python -m uvicorn api:app --reload --app-dir src      # API: http://127.0.0.1:80
 python -m streamlit run UI/streamlit_app.py           # review screen: http://localhost:8501
 ```
 
-Run the tests (91; they use fake models, so they need no API key and run in seconds):
+Run the tests (95; they use fake models, so they need no API key and run in seconds):
 
 ```bash
 python -m pytest tests -q
@@ -183,13 +184,13 @@ Application data (tickets, drafts, resolutions) lives in `data/app.db`; the refe
 src/        retrieval, drafting, verification, pipeline, API, databases
 UI/         Streamlit review screen and its API client
 scripts/    data pipeline (download, split, clean, load, manifest), evaluation and analysis scripts
-tests/      91 pytest tests (fake models, no network)
+tests/      95 pytest tests (fake models, no network)
 data/docs/  the 18 policy documents and the intent-to-document mapping
 results/    measurements, labels, the data manifest and the adjudication trail
-docs/       the requirements specification (SRS)
 ```
 
 ## Evaluation scripts
+Results were measured before the later verification changes.
 
 | Script | What it does |
 |---|---|

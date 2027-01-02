@@ -1,6 +1,4 @@
-"""Application database: tickets, drafts and resolutions created while the app runs.
-It is a separate file from data/supportops.db (the reference data that scripts/load_data.py
-deletes and rebuilds), so rebuilding the reference data never erases agent activity."""
+
 import sqlite3
 from pathlib import Path
 

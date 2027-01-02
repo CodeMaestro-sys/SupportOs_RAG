@@ -1,7 +1,4 @@
-"""Fingerprint of the frozen data and settings.
-Create:  python scripts/make_manifest.py
-Verify:  python scripts/make_manifest.py --check
-"""
+
 import hashlib
 import json
 import os

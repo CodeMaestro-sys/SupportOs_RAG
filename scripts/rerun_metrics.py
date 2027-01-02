@@ -1,10 +1,4 @@
-"""Re-run the retrieval and drafting measurements on the frozen data and log them to results/.
-Run from the project root:
-    python scripts/rerun_metrics.py --part retrieval     (no API calls, a few minutes)
-    python scripts/rerun_metrics.py --part drafting      (about 53 drafter calls; cached ones are free)
-    python scripts/rerun_metrics.py                      (both)
-Check first that the data is unchanged:  python scripts/make_manifest.py --check
-"""
+
 import argparse
 import csv
 import os

@@ -1,7 +1,4 @@
-"""Analyse your hand labels of the 40 blind drafts against the verifier. Run ONLY after both label files are complete:
-    python scripts/final_eval_labels.py
-Needs: results/final_labels_sentences.csv, results/final_labels_drafts.csv, results/final_label_key.json,
-       results/final_drafts.json"""
+
 import argparse
 import csv
 import json

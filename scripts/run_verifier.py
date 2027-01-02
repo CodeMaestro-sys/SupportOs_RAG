@@ -1,7 +1,4 @@
-"""Run the LLM verifier on the 50 labelled drafts and save the outputs.
-Run from the project root:  python scripts/run_verifier.py
-Safe to re-run after a 503/429 error: finished calls come from the cache and cost no quota.
-"""
+
 import json
 import sys
 import time

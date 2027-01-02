@@ -1,16 +1,4 @@
-"""Final evaluation of SupportOps on the held-out test split (run it ONCE, with the settings frozen).
 
-Systems compared on the 92 test tickets and the 23 final abstain tickets:
-  baseline  BM25 over whole documents (top 2), a plain prompt, no citations, no abstain or clarify, always answers
-  full      the real pipeline: dense passage retrieval, prompt C, abstain and clarify, sentence verification
-
-Run from the project root, in this order:
-  python scripts/final_evaluation.py --part retrieval            no API calls
-  python scripts/final_evaluation.py --part drafts --limit 2     a small dry run first (2 tickets per split)
-  python scripts/final_evaluation.py --part drafts               the real run; safe to stop and re-run later
-  python scripts/final_evaluation.py --part export-labels        blind labelling sheets (label BEFORE the summary)
-  python scripts/final_evaluation.py --part summary              tables from the verifier's labels
-"""
 import argparse
 import csv
 import json

@@ -1,8 +1,4 @@
-"""Create drafts with ONE planted error each, so the verifier can be tested on known mistakes.
-Run from the project root:  python scripts/plant_errors.py
-Reads:  results/verification_drafts.json, results/labels_sentences.csv
-Writes: results/planted_drafts.json
-"""
+
 import json
 import random
 import re

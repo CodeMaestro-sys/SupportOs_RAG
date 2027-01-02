@@ -1,9 +1,4 @@
-"""Replace the Bitext {{placeholders}} with consistent fictional ShopEase values.
-Run from the project root:   python scripts/clean_data.py
-Reads data/processed/{past,dev,test,abstain}.csv and writes the matching *_clean.csv files.
-Everything is seeded by the ticket id, so the output is identical on every run, and the same ticket gets the same
-values in its question and its answer. The checks at the end stop the script if rows were lost or reordered, if
-placeholders or braces are left, or if a question or answer is empty."""
+
 import random
 import re
 from collections import Counter

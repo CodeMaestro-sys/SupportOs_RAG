@@ -1,4 +1,4 @@
-"""Text helpers shared by the API and the tests."""
+
 import re
 
 

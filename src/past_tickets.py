@@ -1,4 +1,4 @@
-"""Past resolved tickets as a second source of evidence: find earlier tickets whose question is similar."""
+
 import hashlib
 import re
 from pathlib import Path

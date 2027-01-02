@@ -1,11 +1,3 @@
-"""Apply adjudicated sentence labels WITHOUT touching your original file, and keep an audit trail.
-    python scripts/adjudicate_labels.py                 writes results/final_labels_sentences_adjudicated.csv and
-                                                        results/label_adjudication.md
-    python scripts/adjudicate_labels.py --audit 25      also writes results/label_audit.md: 25 random sentences that you
-                                                        AND the verifier called supported, with their full passages
-Review the CHANGES list below against the full passages in results/final_labelling_view.md before running it.
-The rule: a sentence is supported only if a passage shown to that draft states it. A request for information or an
-offer of help makes no factual claim, so it is not_factual."""
 import argparse
 import csv
 import json

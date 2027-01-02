@@ -1,15 +1,4 @@
-"""Split the raw Bitext data into past tickets, dev tickets, test tickets and abstain tickets.
-Run from the project root:   python scripts/split_data.py [--compare DIR]
-Reads data/raw/bitext.csv and writes data/processed/{past,dev,test,abstain}.csv.
-The split is fixed by the seed, so it is identical on every run (and the final test set is never touched by tuning).
 
-  past     the pool of resolved tickets (all kept intents)
-  dev      2 tickets per kept intent, for choosing prompts and settings
-  test     4 tickets per kept intent, for the final evaluation only
-  abstain  30 tickets from the intents whose policy documents were deliberately left out; those intents never
-           appear in the other three sets, so they are questions the knowledge base cannot answer
-
---compare DIR   after writing, compare the result with the files in DIR (for example a backup of the frozen data)."""
 import argparse
 from pathlib import Path
 

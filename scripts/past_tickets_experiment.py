@@ -1,7 +1,4 @@
-"""Do past resolved tickets help? Compare drafts from policy passages only (prompt C) with drafts that also see the
-two most similar past tickets (prompt D) on the dev tickets and the development abstain tickets.
-Run from the project root:   python scripts/past_tickets_experiment.py
-Costs about 53 new drafter calls plus up to about 40 verifier calls; repeats come from the cache."""
+
 import json
 import os
 import sys

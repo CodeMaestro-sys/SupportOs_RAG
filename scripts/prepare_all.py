@@ -1,8 +1,4 @@
-"""Rebuild all the data from the raw download and check that the result is identical to the frozen data.
-Run from the project root:   python scripts/prepare_all.py
-Steps (each is a script in scripts/): download_data, split_data, clean_data, load_data, then the manifest check.
-The manifest check compares file hashes with results/data_manifest.json, so 'DATA UNCHANGED' proves that a fresh
-clone of the repository rebuilds exactly the data that all the results were measured on."""
+
 import subprocess
 import sys
 from pathlib import Path

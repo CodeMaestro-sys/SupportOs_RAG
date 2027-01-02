@@ -1,8 +1,4 @@
-"""Compare the LLM check, the rule check and both together on natural and planted drafts.
-Run from the project root AFTER your sentence labels are final:  python scripts/evaluate_verifier.py
-Needs: results/verification_drafts.json, results/verifier_outputs.json, results/labels_sentences.csv,
-       results/planted_drafts.json
-"""
+
 import json
 import math
 import os

@@ -1,9 +1,4 @@
-"""Download the Bitext customer support dataset and save it, unchanged, as data/raw/bitext.csv.
-Run from the project root:
-    python scripts/download_data.py                      the latest version of the dataset
-    python scripts/download_data.py --revision SHA       a specific version (see results/data_source.json)
-The dataset repository can change over time, which would change the row order and so the split. That is why the
-version that was downloaded is recorded in results/data_source.json."""
+
 import argparse
 import json
 from datetime import date

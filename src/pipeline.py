@@ -1,5 +1,4 @@
-"""The SupportOps pipeline: retrieve passages, draft a reply, verify it sentence by sentence.
-No web code here, so it can be tested without a server."""
+
 import os
 import re
 import threading

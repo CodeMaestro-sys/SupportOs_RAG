@@ -1,7 +1,4 @@
-"""SupportOps API.  Run from the project root:
-    python -m uvicorn api:app --reload --app-dir src
-then open http://127.0.0.1:8000/docs
-"""
+
 import difflib
 import json
 import logging
